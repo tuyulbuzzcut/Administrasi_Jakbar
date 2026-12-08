@@ -1,0 +1,1 @@
+window.OGIS_LAYER_MANIFEST = {"version":1,"generator":"qgis2web","mapFormat":"leaflet","projectTitle":"project","nextPermalink":2,"layers":[{"qgisId":"Adm_Jakbar_849023a2_31a7_4acf_b6e8_189ad361a754","permalink":"001","dataHash":"sha256:da6ab4de57376a9dc9ad5c48ced896ef62381c98c049397a80dddfe94d0d3ffe","pbfHash":null,"pbfOptions":null,"outputKey":"Adm_Jakbar_0"}]};
